@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision
+timm>=1.0
+huggingface_hub
+transformers          # only needed for phikon / phikon-v2 / hf:<repo> extractors
+openslide-python      # plus the OpenSlide system library
+opencv-python-headless
+numpy
+matplotlib
+scikit-learn
+tqdm
+pyyaml
