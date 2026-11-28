@@ -1,0 +1,10 @@
+aggregation: attention
+attn_heads: 4                # 4 attention vectors per slide -> set distance
+set_distance: chamfer
+optimizer: hybrid
+standardize: patch
+attn_dropout: 0.25
+entropy_weight: 0.01
+patch_dropout: 0.3
+weight_decay: 1e-4
+diversity_weight: 0.01
