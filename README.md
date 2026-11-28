@@ -302,7 +302,3 @@ If you use this code, please cite:
 EPMIL-v2 extends the original implementation at https://github.com/AICAN-Research/EP-MIL. Please also cite the foundation model you use for feature extraction.
 
 ---
-
-## License
-
-Choose a license for this repository, for example MIT or Apache-2.0. Each foundation model has its own license, and several are non-commercial or research-only. Check them before use.
