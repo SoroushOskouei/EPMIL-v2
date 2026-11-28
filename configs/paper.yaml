@@ -1,0 +1,14 @@
+aggregation: mean
+metric: euclidean
+n_prototypes: 8
+proto_init: sample
+optimizer: evolution
+fitness_metric: f1_macro
+population: 7
+generations: 240
+elitism: 2
+crossover: uniform
+crossover_rate: 0.8
+mutation_rate: 0.3
+mutation_strength: 0.1
+standardize: slide
