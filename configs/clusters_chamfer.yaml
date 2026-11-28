@@ -1,0 +1,7 @@
+aggregation: cluster
+n_clusters: 8
+set_distance: chamfer        # or hausdorff / avg_hausdorff / one_sided_chamfer
+metric: euclidean
+n_prototypes: 8
+optimizer: hybrid            # evolve, then refine with gradients
+epochs: 200
